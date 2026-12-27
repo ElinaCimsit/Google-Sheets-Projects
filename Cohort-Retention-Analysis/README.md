@@ -30,10 +30,10 @@ The goal of this project was to analyze customer behavior by cohort, measure ret
 
 ## Key Insights
 
-- January and July had the largest customer cohorts.
+- July had the largest customer cohort (452 customers), followed by January and August (317 each).
 - Customer acquisition was lower during several months in spring and early summer.
 - Retention declined over time across all cohorts.
-- Early-month retention was stronger for several cohorts, especially January and February.
+- First-month retention ranged from 48.9% (August) to 60.5% (September). February was also strong at 58.4%, while January was among the lowest at 50.5%.
 - July generated the strongest cumulative revenue among the analyzed cohorts.
 - Revenue performance varied significantly between acquisition cohorts, showing that cohort size alone did not fully determine long-term value.
 
